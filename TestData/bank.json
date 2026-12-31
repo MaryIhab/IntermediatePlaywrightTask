@@ -1,0 +1,9 @@
+{
+    "accountNumber": "1002",
+    "depositAmount": "1000",
+    "withdrawAmount": "100",
+    "firstName": "Mona", 
+    "lastName": "Adel", 
+    "postCode": "11511", 
+    "currency": "Dollar" 
+}
